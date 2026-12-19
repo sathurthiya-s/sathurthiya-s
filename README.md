@@ -30,6 +30,7 @@ Python Backend Developer | Python | FastAPI | REST APIs | MySQL | React
 ### 📫 Connect With Me
 
 - GitHub: https://github.com/sathurthiya-s
+- LinkedIn: https://www.linkedin.com/in/ssathurthiya/
 
 ---
 
