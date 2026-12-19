@@ -2,7 +2,7 @@
 
 ### Python Backend Developer
 
-I'm a Python Backend Developer interested in building web applications and REST APIs.
+Python Backend Developer | Python | FastAPI | REST APIs | MySQL | React
 
 ### 💻 Technical Skills
 
