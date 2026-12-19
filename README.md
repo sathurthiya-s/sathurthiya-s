@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Sathurthiya! 👋
 
-<!--
-**sathurthiya-s/sathurthiya-s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Backend Developer
 
-Here are some ideas to get you started:
+I'm a Python Backend Developer interested in building web applications and REST APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+
+- **Programming Language:** Python
+- **Backend:** FastAPI, REST APIs
+- **Frontend:** React, JavaScript
+- **Database:** MySQL, SQLite
+- **API Testing:** Swagger, Postman
+- **Tools:** Git, GitHub
+
+### 🚀 Featured Projects
+
+**1. FreshMart – Grocery Shopping Platform**
+- Developed using FastAPI, React, and MySQL.
+- Grocery product management and backend API integration.
+
+**2. FitTrack – Fitness Tracking System**
+- Developed using FastAPI and React.
+- Fitness activity tracking and Google Fit integration.
+
+**3. MediCare Plus – Healthcare Management System**
+- Developed using FastAPI and React.
+- Patient information, medical reports, and prescription management.
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/sathurthiya-s
+
+---
+
+*Always interested in learning new technologies and building practical applications.*
